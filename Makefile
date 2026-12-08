@@ -187,12 +187,14 @@ package: github_version
 	python -m PyInstaller \
 		--clean \
 		--onefile \
+		--noupx \
 		--name sd-log-cleaner \
 		log-cleaner/cleanup_log.py
 
 	python -m PyInstaller \
 		--clean \
 		--onefile \
+		--noupx \
 		--name sd-eventscreenshot-cleaner \
 		clean-ocr-screenshot/cleanup_screenshot.py
 
