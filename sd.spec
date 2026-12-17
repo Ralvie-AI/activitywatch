@@ -177,7 +177,6 @@ sdw_exe = EXE(
     name="sd-watcher-window",
     debug=False,
     strip=False,
-    upx=False,
     console=True,
     entitlements_file=entitlements_file,
     codesign_identity=codesign_identity,
@@ -188,7 +187,6 @@ sdw_coll = COLLECT(
     sd_watcher_window_a.zipfiles,
     sd_watcher_window_a.datas,
     strip=False,
-    upx=False,
     name="sd-watcher-window",
 )
 
@@ -200,7 +198,6 @@ sda_exe = EXE(
     name="sd-watcher-afk",
     debug=False,
     strip=False,
-    upx=False,
     console=True,
     entitlements_file=entitlements_file,
     codesign_identity=codesign_identity,
@@ -211,7 +208,6 @@ sda_coll = COLLECT(
     sd_watcher_afk_a.zipfiles,
     sd_watcher_afk_a.datas,
     strip=False,
-    upx=False,
     name="sd-watcher-afk",
 )
 
@@ -224,7 +220,6 @@ sds_exe = EXE(
     name="sd-server",
     debug=False,
     strip=False,
-    upx=False,
     console=True,
     entitlements_file=entitlements_file,
     codesign_identity=codesign_identity,
@@ -235,7 +230,6 @@ sds_coll = COLLECT(
     sd_server_a.zipfiles,
     sd_server_a.datas,
     strip=False,
-    upx=False,
     name="sd-server",
 )
 
@@ -247,7 +241,6 @@ sdq_exe = EXE(
     name="sd-main",
     debug=True,
     strip=False,
-    upx=False,
     icon=icon,
     console=False if platform.system() == "Windows" else True,
     entitlements_file=entitlements_file,
@@ -259,7 +252,6 @@ sdq_coll = COLLECT(
     sd_main_a.zipfiles,
     sd_main_a.datas,
     strip=False,
-    upx=False,
     name="sd-main",
 )
 
