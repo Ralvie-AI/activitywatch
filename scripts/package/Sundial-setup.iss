@@ -7,6 +7,7 @@
 #define MyAppPublisher "Ralvie AI Inc,"
 ;#define MyAppURL "https://Sundial.net/"
 #define MyAppExeName "sd-main.exe"
+#define MyAppUserModelID "net.ralvie.Sundial"
 #define RootDir "..\.."
 #define DistDir "..\..\dist"
 
@@ -67,8 +68,8 @@ Type: dirifempty; Name: "{autopf}\{#MyAppName}"
 ; Add any additional uninstallation cleanup steps here, such as removing registry entries
  
 [Icons]
-Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Comment: "Sundial";
-Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon; Comment: "Sundial";
+Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Comment: "Sundial"; AppUserModelID: "{#MyAppUserModelID}"
+Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon; Comment: "Sundial"; AppUserModelID: "{#MyAppUserModelID}"
  
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "{cm:LaunchProgram,{#StringChange(MyAppName, '&', '&&')}}"; Flags: nowait postinstall skipifsilent

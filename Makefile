@@ -7,7 +7,7 @@
 #
 # We recommend creating and activating a Python virtualenv before building.
 # Instructions on how to do this can be found in the guide linked above.
-export RELEASE_VERSION=1.3.5
+export RELEASE_VERSION=1.4.0
 
 .PHONY: build install test clean clean_all
 
@@ -219,12 +219,12 @@ package: github_version
 	rm -rf dist/Sundial/cryptography-41.0.5.dist-info
 	rm -rf dist/Sundial/attrs-23.1.0.dist-info
 	rm -rf dist/Sundial/PySide6/translations/*.qm
-	cp dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.pak dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.tmp
-	rm -rf dist/Sundial/PySide6/translations/qtwebengine_locales/*.pak 
-	cp dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.tmp dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.pak
-	rm -rf dist/Sundial/PySide6/translations/qtwebengine_locales/*.tmp
-	rm -rf dist/Sundial/sd-main.desktop
-	cp -r scripts/dlls/lib* dist/Sundial/PySide6/	
+# 	cp dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.pak dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.tmp
+# 	rm -rf dist/Sundial/PySide6/translations/qtwebengine_locales/*.pak 
+# 	cp dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.tmp dist/Sundial/PySide6/translations/qtwebengine_locales/en-US.pak
+# 	rm -rf dist/Sundial/PySide6/translations/qtwebengine_locales/*.tmp
+# 	rm -rf dist/Sundial/sd-main.desktop
+# 	cp -r scripts/dlls/lib* dist/Sundial/PySide6/	
 	mv dist/sd-log-cleaner.exe dist/Sundial/
 	mv dist/sd-eventscreenshot-cleaner.exe dist/Sundial/
 	 
